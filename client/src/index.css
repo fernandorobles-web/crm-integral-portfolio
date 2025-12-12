@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Estilos globales básicos para el portfolio */
+body {
+  @apply bg-slate-50 text-slate-900 antialiased;
+}
+
+#root {
+  @apply min-h-screen;
+}
